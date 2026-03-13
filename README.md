@@ -11,15 +11,6 @@
 如果你在 Obsidian 中阅读，这套结构适合逐章消化。  
 如果你直接在 GitHub 或其他 Markdown 阅读器里阅读，也可以从下面的索引直接进入对应章节。
 
-## 文件索引
-
-- [tailwind-css-catalog.md](./tailwind-css-catalog.md)
-  作用：整套教程的目录说明和章节摘要。
-- [chapters](./chapters)
-  作用：按章节拆分后的正式教程内容。
-- [AGENTS.md](./AGENTS.md)
-  作用：仓库写作与校验约束，不是普通读者的主要入口。
-
 ## 章节目录
 
 1. [第 1 章：Tailwind CSS 是什么，以及你该怎么读这篇教程](./chapters/01.intro.md)
